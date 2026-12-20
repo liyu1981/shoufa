@@ -48,3 +48,9 @@ yarn-error.log*
 # dev orchestrator lock
 /.shoufa-dev.lock
 /server/src/version.zig
+
+# atrain local state
+/.atrain/
+*.db-wal
+*.db-shm
+
